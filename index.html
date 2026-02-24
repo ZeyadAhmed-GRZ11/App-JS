@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eclipse Store | Premium Jewelry</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo" id="logoBtn">ECLIPSE</div>
+        
+        <div class="search-container">
+            <select id="searchType">
+                <option value="name">Product Name</option>
+                <option value="category">Category</option>
+            </select>
+            <input type="text" id="searchInput" placeholder="Search our collection...">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="user-actions" id="headerActions">
+            </div>
+    </header>
+
+    <main>
+        <section id="view-products" class="view active">
+            <div class="hero-section">
+                <h1>Timeless Elegance</h1>
+                <p>Curated jewelry for the modern minimalist.</p>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section id="view-login" class="view">
+            <div class="auth-box">
+                <h2>Welcome Back</h2>
+                <form id="loginForm">
+                    <input type="email" id="loginEmail" placeholder="Email Address" required>
+                    <input type="password" id="loginPass" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Sign In</button>
+                </form>
+                <p>New to Eclipse? <a href="#" id="linkToRegister">Create account</a></p>
+            </div>
+        </section>
+
+        <section id="view-register" class="view">
+            <div class="auth-box">
+                <h2>Create Account</h2>
+                <form id="registerForm">
+                    <div class="form-row">
+                        <input type="text" id="regFName" placeholder="First Name" required>
+                        <input type="text" id="regLName" placeholder="Last Name" required>
+                    </div>
+                    <input type="email" id="regEmail" placeholder="Email Address" required>
+                    <input type="password" id="regPass" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Register</button>
+                </form>
+                <p>Already have an account? <a href="#" id="linkToLogin">Login</a></p>
+            </div>
+        </section>
+
+        <section id="view-cart" class="view">
+            <div class="cart-header">
+                <h2>Your Selection</h2>
+            </div>
+            
+            <div class="cart-items-container" id="cartItemsContainer">
+                </div>
+
+            <div class="cart-summary">
+                <h3>Total Amount: $<span id="totalPrice">0.00</span></h3>
+                <button class="btn-primary" style="max-width: 300px; margin-top: 20px;">Proceed to Checkout</button>
+            </div>
+            
+            <div class="favorites-section">
+                <h3><i class="fas fa-heart"></i> Items You Liked</h3>
+                <div class="product-grid" id="favoritesGrid"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
